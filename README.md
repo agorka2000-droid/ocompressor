@@ -52,8 +52,10 @@ The window can be resized; **View** sets the size of what is in it.
 
 ## Installing
 
-There is no release yet. When there is one, [docs/install.md](docs/install.md) tells what goes where.
-Until then, build it.
+Get the installer from the [releases](https://github.com/agorka2000-droid/ocompressor/releases/latest):
+the `.exe` for Windows 10 and 11 (x64), the `.pkg` for macOS 10.15 or later (Apple Silicon and
+Intel). They are not signed, so both systems warn about them; [docs/install.md](docs/install.md)
+tells how to go on, and what goes where.
 
 ## Building
 
